@@ -2007,7 +2007,57 @@ ul, ol {
 
 /* Laptop/Desktop View: Slide 0 (Projector) & Slide 2 (Speaker) Full-Slide Background Layout */
 @media (min-width: 769px) {
-  .slide-item[data-slide="0"] .slide-img,
+  /* Slide 0 (Projector): Display full banner image inside slider without zoom or cropping */
+  .slide-item[data-slide="0"] .slide-bg-container {
+    background-color: #0B0E17 !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: right center !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-overlay {
+    background: linear-gradient(90deg, rgba(11, 14, 23, 0.96) 0%, rgba(11, 14, 23, 0.82) 36%, rgba(11, 14, 23, 0.2) 65%, rgba(11, 14, 23, 0) 100%) !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-title {
+    color: #FFFFFF !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-desc {
+    color: rgba(255, 255, 255, 0.85) !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-price-badge {
+    background: rgba(15, 23, 42, 0.85) !important;
+    border: 1px solid rgba(56, 189, 248, 0.4) !important;
+    box-shadow: none !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-price-badge .price-tag {
+    color: #38BDF8 !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-price-badge .price-label {
+    color: #94A3B8 !important;
+  }
+
+  .slide-item[data-slide="0"] .btn-outline {
+    color: #FFFFFF !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+    background: transparent !important;
+  }
+
+  .slide-item[data-slide="0"] .btn-outline:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+  }
+
+  /* Slide 2 (Speaker): Full-slide background layout with crisp framing */
   .slide-item[data-slide="2"] .slide-img {
     width: 100% !important;
     height: 100% !important;
@@ -2015,51 +2065,6 @@ ul, ol {
     object-position: center 60% !important;
   }
 
-  /* Desktop View: Keep desktop view unchanged - hide badges on Slide 0 & 2 on desktop */
-  .slide-item[data-slide="0"] .slide-badge,
-  .slide-item[data-slide="2"] .slide-badge {
-    display: none !important;
-  }
-
-  /* Slide 0 (Projector): Black text and high-contrast light gradient overlay on laptop view only */
-  .slide-item[data-slide="0"] .slide-overlay {
-    background: linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.80) 45%, rgba(255, 255, 255, 0.20) 75%, rgba(255, 255, 255, 0) 100%) !important;
-  }
-
-  .slide-item[data-slide="0"] .slide-title {
-    color: #000000 !important;
-  }
-
-  .slide-item[data-slide="0"] .slide-desc {
-    color: #1E293B !important;
-  }
-
-  .slide-item[data-slide="0"] .slide-price-badge {
-    background: rgba(255, 255, 255, 0.90) !important;
-    border: 1px solid rgba(0, 0, 0, 0.18) !important;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08) !important;
-  }
-
-  .slide-item[data-slide="0"] .slide-price-badge .price-tag {
-    color: #0066CC !important;
-  }
-
-  .slide-item[data-slide="0"] .slide-price-badge .price-label {
-    color: #334155 !important;
-  }
-
-  .slide-item[data-slide="0"] .btn-outline {
-    color: #0F172A !important;
-    border-color: rgba(15, 23, 42, 0.5) !important;
-  }
-
-  .slide-item[data-slide="0"] .btn-outline:hover {
-    background: #0F172A !important;
-    color: #FFFFFF !important;
-    border-color: #0F172A !important;
-  }
-
-  /* Slide 2 (Speaker): Consistent dark overlay matching 3rd reference slide and remaining slides */
   .slide-item[data-slide="2"] .slide-overlay {
     background: linear-gradient(90deg, rgba(11, 14, 23, 0.85) 0%, rgba(11, 14, 23, 0.55) 45%, rgba(11, 14, 23, 0.15) 100%) !important;
   }
@@ -2073,6 +2078,23 @@ ul, ol {
     background: rgba(255, 255, 255, 0.15) !important;
     color: #FFFFFF !important;
     border-color: #FFFFFF !important;
+  }
+
+  /* Purple badge style directly above Projector & Speaker headings on laptop view (matching Reference Image 3) */
+  .slide-item[data-slide="0"] .slide-badge,
+  .slide-item[data-slide="2"] .slide-badge {
+    display: inline-block !important;
+    color: #CE93D8 !important;
+    background: rgba(142, 36, 170, 0.22) !important;
+    border: 1px solid rgba(206, 147, 216, 0.35) !important;
+    font-family: var(--font-display) !important;
+    font-size: 0.8125rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    padding: 0.35rem 0.85rem !important;
+    border-radius: 9999px !important;
+    margin-bottom: 0.85rem !important;
   }
 }
 
@@ -4009,12 +4031,13 @@ img, video, iframe {
   .slide-item[data-slide="0"] .slide-badge,
   .slide-item[data-slide="2"] .slide-badge {
     display: inline-block !important;
-    background: rgba(139, 92, 246, 0.2) !important;
-    border: 1px solid rgba(167, 139, 250, 0.5) !important;
-    color: #C4B5FD !important;
+    background: rgba(142, 36, 170, 0.22) !important;
+    border: 1px solid rgba(206, 147, 216, 0.35) !important;
+    color: #CE93D8 !important;
+    font-family: var(--font-display) !important;
     font-size: 0.72rem !important;
-    font-weight: 700 !important;
-    letter-spacing: 0.1em !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.12em !important;
     padding: 4px 10px !important;
     border-radius: 9999px !important;
     text-transform: uppercase !important;
