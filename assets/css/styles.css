@@ -2007,20 +2007,39 @@ ul, ol {
 
 /* Laptop/Desktop View: Slide 0 (Projector) & Slide 2 (Speaker) Full-Slide Background Layout */
 @media (min-width: 769px) {
-  /* Slide 0 (Projector): Display full banner image inside slider without zoom or cropping */
+  /* Slide 0 (Projector): Display full banner with balanced zoom and compact bottom spacing */
   .slide-item[data-slide="0"] .slide-bg-container {
+    position: absolute !important;
+    inset: 0 !important;
+    overflow: hidden !important;
     background-color: #0B0E17 !important;
   }
 
+  .slide-item[data-slide="0"] .slide-bg-container::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: -30px !important;
+    background: url("../images/hero/hero_slide_projector_zebronics.jpg") center center / cover no-repeat !important;
+    filter: blur(25px) brightness(0.65) !important;
+    z-index: 0 !important;
+  }
+
   .slide-item[data-slide="0"] .slide-img {
+    position: relative !important;
+    z-index: 1 !important;
     width: 100% !important;
     height: 100% !important;
-    object-fit: cover !important;
-    object-position: center center !important;
+    object-fit: contain !important;
+    object-position: center 30% !important;
+    transform: scale(1.25) !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4) !important;
   }
 
   .slide-item[data-slide="0"] .slide-overlay {
-    background: linear-gradient(90deg, rgba(11, 14, 23, 0.72) 0%, rgba(11, 14, 23, 0.48) 38%, rgba(11, 14, 23, 0.12) 70%, rgba(11, 14, 23, 0) 100%) !important;
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: 2 !important;
+    background: linear-gradient(90deg, rgba(11, 14, 23, 0.72) 0%, rgba(11, 14, 23, 0.40) 38%, rgba(11, 14, 23, 0.08) 70%, rgba(11, 14, 23, 0) 100%) !important;
   }
 
   .slide-item[data-slide="0"] .slide-title {
