@@ -2015,12 +2015,12 @@ ul, ol {
   .slide-item[data-slide="0"] .slide-img {
     width: 100% !important;
     height: 100% !important;
-    object-fit: contain !important;
-    object-position: right center !important;
+    object-fit: cover !important;
+    object-position: center center !important;
   }
 
   .slide-item[data-slide="0"] .slide-overlay {
-    background: linear-gradient(90deg, rgba(11, 14, 23, 0.96) 0%, rgba(11, 14, 23, 0.82) 36%, rgba(11, 14, 23, 0.2) 65%, rgba(11, 14, 23, 0) 100%) !important;
+    background: linear-gradient(90deg, rgba(11, 14, 23, 0.72) 0%, rgba(11, 14, 23, 0.48) 38%, rgba(11, 14, 23, 0.12) 70%, rgba(11, 14, 23, 0) 100%) !important;
   }
 
   .slide-item[data-slide="0"] .slide-title {
