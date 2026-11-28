@@ -2007,7 +2007,39 @@ ul, ol {
 
 /* Laptop/Desktop View: Slide 0 (Projector) & Slide 2 (Speaker) Full-Slide Background Layout */
 @media (min-width: 769px) {
-  /* Slide 0 (Projector): Display full banner image inside slider without zoom or cropping */
+  .hero-slider-section {
+    position: relative !important;
+    width: 100% !important;
+    aspect-ratio: 16 / 9 !important;
+    height: auto !important;
+    min-height: unset !important;
+    max-height: 1080px !important;
+    background-color: #0B0E17 !important;
+    overflow: hidden !important;
+    display: block !important;
+  }
+
+  .slider-viewport {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .slide-item {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .slide-bg-container {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  /* Slide 0 (Projector): Display 1920x1080 banner image perfectly with exact 16:9 aspect ratio */
   .slide-item[data-slide="0"] .slide-bg-container {
     background-color: #0B0E17 !important;
   }
@@ -2015,46 +2047,18 @@ ul, ol {
   .slide-item[data-slide="0"] .slide-img {
     width: 100% !important;
     height: 100% !important;
-    object-fit: contain !important;
-    object-position: right center !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    display: block !important;
   }
 
+  /* Ensure all Projector banner headings, setups, and badges remain 100% visible and uncropped */
   .slide-item[data-slide="0"] .slide-overlay {
-    background: linear-gradient(90deg, rgba(11, 14, 23, 0.96) 0%, rgba(11, 14, 23, 0.82) 36%, rgba(11, 14, 23, 0.2) 65%, rgba(11, 14, 23, 0) 100%) !important;
+    display: none !important;
   }
 
-  .slide-item[data-slide="0"] .slide-title {
-    color: #FFFFFF !important;
-  }
-
-  .slide-item[data-slide="0"] .slide-desc {
-    color: rgba(255, 255, 255, 0.85) !important;
-  }
-
-  .slide-item[data-slide="0"] .slide-price-badge {
-    background: rgba(15, 23, 42, 0.85) !important;
-    border: 1px solid rgba(56, 189, 248, 0.4) !important;
-    box-shadow: none !important;
-  }
-
-  .slide-item[data-slide="0"] .slide-price-badge .price-tag {
-    color: #38BDF8 !important;
-  }
-
-  .slide-item[data-slide="0"] .slide-price-badge .price-label {
-    color: #94A3B8 !important;
-  }
-
-  .slide-item[data-slide="0"] .btn-outline {
-    color: #FFFFFF !important;
-    border-color: rgba(255, 255, 255, 0.4) !important;
-    background: transparent !important;
-  }
-
-  .slide-item[data-slide="0"] .btn-outline:hover {
-    background: rgba(255, 255, 255, 0.15) !important;
-    color: #FFFFFF !important;
-    border-color: #FFFFFF !important;
+  .slide-item[data-slide="0"] .slide-content-wrapper {
+    display: none !important;
   }
 
   /* Slide 2 (Speaker): Full-slide background layout with crisp framing */
@@ -2080,8 +2084,7 @@ ul, ol {
     border-color: #FFFFFF !important;
   }
 
-  /* Purple badge style directly above Projector & Speaker headings on laptop view (matching Reference Image 3) */
-  .slide-item[data-slide="0"] .slide-badge,
+  /* Purple badge style directly above Speaker heading on laptop view (matching Reference Image 3) */
   .slide-item[data-slide="2"] .slide-badge {
     display: inline-block !important;
     color: #CE93D8 !important;
