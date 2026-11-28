@@ -4012,8 +4012,11 @@ img, video, iframe {
   }
 
   .slide-item[data-slide="0"] .slide-overlay,
+  .slide-item[data-slide="2"] .slide-overlay {
+    display: none !important;
+  }
+
   .slide-item[data-slide="1"] .slide-overlay,
-  .slide-item[data-slide="2"] .slide-overlay,
   .slide-item[data-slide="3"] .slide-overlay,
   .slide-item[data-slide="4"] .slide-overlay,
   .slide-item[data-slide="5"] .slide-overlay {
@@ -4022,9 +4025,99 @@ img, video, iframe {
     background: linear-gradient(180deg, rgba(11, 14, 23, 0) 65%, rgba(11, 14, 23, 0.75) 100%) !important;
   }
 
+  /* Mobile Clean Layout for Projector (Slide 0) and Speaker (Slide 2) */
+  .slide-item[data-slide="0"] .slide-badge,
+  .slide-item[data-slide="2"] .slide-badge,
+  .slide-item[data-slide="0"] .slide-service-options,
+  .slide-item[data-slide="2"] .slide-service-options,
+  .slide-item[data-slide="0"] .slide-actions,
+  .slide-item[data-slide="2"] .slide-actions,
+  .slide-item[data-slide="0"] .slide-desc,
+  .slide-item[data-slide="2"] .slide-desc {
+    display: none !important;
+  }
+
   .slide-item[data-slide="0"] .slide-content-wrapper,
+  .slide-item[data-slide="2"] .slide-content-wrapper {
+    position: relative !important;
+    z-index: 5 !important;
+    width: 100% !important;
+    padding: 0.65rem 1rem 0.85rem !important;
+    background: #0B0E17 !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-content,
+  .slide-item[data-slide="2"] .slide-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 0.45rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-title,
+  .slide-item[data-slide="2"] .slide-title {
+    font-size: 1.25rem !important;
+    font-weight: 800 !important;
+    color: #FFFFFF !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-pricing-options-wrap,
+  .slide-item[data-slide="2"] .slide-pricing-options-wrap {
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+    display: flex !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-price-badge,
+  .slide-item[data-slide="2"] .slide-price-badge {
+    margin: 0 !important;
+    padding: 0.25rem 0.75rem !important;
+    background: rgba(56, 189, 248, 0.12) !important;
+    border: 1px solid rgba(56, 189, 248, 0.4) !important;
+    border-radius: 9999px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.35rem !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-price-badge .price-tag,
+  .slide-item[data-slide="2"] .slide-price-badge .price-tag {
+    font-size: 1.1rem !important;
+    font-weight: 800 !important;
+    color: #38BDF8 !important;
+    line-height: 1 !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-price-badge .price-label,
+  .slide-item[data-slide="2"] .slide-price-badge .price-label {
+    font-size: 0.65rem !important;
+    color: #94A3B8 !important;
+    line-height: 1 !important;
+  }
+
+  .slide-item[data-slide="0"] .slide-full-hitbox,
+  .slide-item[data-slide="2"] .slide-full-hitbox {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: 10 !important;
+    cursor: pointer !important;
+    display: block !important;
+  }
+
   .slide-item[data-slide="1"] .slide-content-wrapper,
-  .slide-item[data-slide="2"] .slide-content-wrapper,
   .slide-item[data-slide="3"] .slide-content-wrapper,
   .slide-item[data-slide="4"] .slide-content-wrapper,
   .slide-item[data-slide="5"] .slide-content-wrapper {
