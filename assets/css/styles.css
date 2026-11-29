@@ -2081,6 +2081,50 @@ ul, ol {
     border-color: #FFFFFF !important;
   }
 
+  /* Slide 1 (Home Theatre): Full-slide background layout with extreme left to right coverage */
+  .slide-item[data-slide="1"] .slide-bg-container {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    background-color: transparent !important;
+  }
+
+  .slide-item[data-slide="1"] .slide-img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    object-fit: cover !important;
+    object-position: center 58% !important;
+    display: block !important;
+    transform: none !important;
+    box-shadow: none !important;
+  }
+
+  .slide-item[data-slide="1"] .slide-overlay {
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: 2 !important;
+    background: linear-gradient(90deg, rgba(11, 14, 23, 0.65) 0%, rgba(11, 14, 23, 0.35) 42%, rgba(11, 14, 23, 0.05) 75%, rgba(11, 14, 23, 0) 100%) !important;
+  }
+
+  .slide-item[data-slide="1"] .btn-outline {
+    color: #FFFFFF !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+  }
+
+  .slide-item[data-slide="1"] .btn-outline:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+  }
+
   /* Slide 2 (Speaker): Full-slide background layout with crisp framing */
   .slide-item[data-slide="2"] .slide-img {
     width: 100% !important;
