@@ -2000,6 +2000,10 @@ ul, ol {
   z-index: 1;
 }
 
+.slide-bg-container picture {
+  display: contents;
+}
+
 .slide-img, .slide-background {
   width: 100%;
   height: 100%;
