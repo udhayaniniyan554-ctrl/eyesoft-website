@@ -1944,7 +1944,10 @@ ul, ol {
    ========================================================================== */
 .hero-slider-section {
   position: relative;
-  width: 100%;
+  width: 100vw;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
   height: 560px;
   min-height: 480px;
   max-height: 640px;
@@ -2007,32 +2010,30 @@ ul, ol {
 
 /* Laptop/Desktop View: Slide 0 (Projector) & Slide 2 (Speaker) Full-Slide Background Layout */
 @media (min-width: 769px) {
-  /* Slide 0 (Projector): Display full banner with balanced zoom and compact bottom spacing */
+  /* Slide 0 (Projector): Display actual banner full width across 100% of viewport touching both edges */
   .slide-item[data-slide="0"] .slide-bg-container {
     position: absolute !important;
     inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
     overflow: hidden !important;
-    background-color: #0B0E17 !important;
-  }
-
-  .slide-item[data-slide="0"] .slide-bg-container::before {
-    content: "" !important;
-    position: absolute !important;
-    inset: -30px !important;
-    background: url("../images/hero/hero_slide_projector_zebronics.jpg") center center / cover no-repeat !important;
-    filter: blur(25px) brightness(0.65) !important;
-    z-index: 0 !important;
+    background-color: transparent !important;
   }
 
   .slide-item[data-slide="0"] .slide-img {
-    position: relative !important;
-    z-index: 1 !important;
+    position: absolute !important;
+    inset: 0 !important;
     width: 100% !important;
     height: 100% !important;
-    object-fit: contain !important;
-    object-position: center 30% !important;
-    transform: scale(1.25) !important;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    object-fit: cover !important;
+    object-position: center 48% !important;
+    display: block !important;
+    transform: none !important;
+    box-shadow: none !important;
   }
 
   .slide-item[data-slide="0"] .slide-overlay {
