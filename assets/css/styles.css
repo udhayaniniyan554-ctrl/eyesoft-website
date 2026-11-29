@@ -2034,7 +2034,7 @@ ul, ol {
     margin: 0 !important;
     padding: 0 !important;
     object-fit: cover !important;
-    object-position: center 48% !important;
+    object-position: center !important;
     display: block !important;
     transform: none !important;
     box-shadow: none !important;
