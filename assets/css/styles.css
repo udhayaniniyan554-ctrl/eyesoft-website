@@ -2014,8 +2014,10 @@ ul, ol {
 
 /* Laptop/Desktop View: Slide 0 (Projector) & Slide 2 (Speaker) Full-Slide Background Layout */
 @media (min-width: 769px) {
-  /* Slide 0 (Projector): Display actual banner full width across 100% of viewport touching both edges */
-  .slide-item[data-slide="0"] .slide-bg-container {
+  /* Slide 0 (Projector), Slide 3 (Education) & Slide 4 (LED Solutions): Display actual banner full width across 100% of viewport touching both edges */
+  .slide-item[data-slide="0"] .slide-bg-container,
+  .slide-item[data-slide="3"] .slide-bg-container,
+  .slide-item[data-slide="4"] .slide-bg-container {
     position: absolute !important;
     inset: 0 !important;
     width: 100% !important;
@@ -2026,7 +2028,9 @@ ul, ol {
     background-color: transparent !important;
   }
 
-  .slide-item[data-slide="0"] .slide-img {
+  .slide-item[data-slide="0"] .slide-img,
+  .slide-item[data-slide="3"] .slide-img,
+  .slide-item[data-slide="4"] .slide-img {
     position: absolute !important;
     inset: 0 !important;
     width: 100% !important;
@@ -4025,6 +4029,8 @@ img, video, iframe {
   .slide-item[data-slide="0"] .slide-bg-container,
   .slide-item[data-slide="1"] .slide-bg-container,
   .slide-item[data-slide="2"] .slide-bg-container,
+  .slide-item[data-slide="3"] .slide-bg-container,
+  .slide-item[data-slide="4"] .slide-bg-container,
   .slide-item[data-slide="5"] .slide-bg-container {
     position: relative !important;
     inset: auto !important;
@@ -4032,18 +4038,6 @@ img, video, iframe {
     height: auto !important;
     aspect-ratio: 16 / 9 !important;
     background-color: #0B0E17 !important;
-    overflow: hidden !important;
-    flex-shrink: 0 !important;
-  }
-
-  .slide-item[data-slide="3"] .slide-bg-container,
-  .slide-item[data-slide="4"] .slide-bg-container {
-    position: relative !important;
-    inset: auto !important;
-    width: 100% !important;
-    height: auto !important;
-    aspect-ratio: 1376 / 768 !important;
-    background-color: transparent !important;
     overflow: hidden !important;
     flex-shrink: 0 !important;
   }
