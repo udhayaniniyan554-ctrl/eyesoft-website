@@ -2012,12 +2012,14 @@ ul, ol {
   display: block;
 }
 
-/* Laptop/Desktop View: Slide 0 (Projector) & Slide 2 (Speaker) Full-Slide Background Layout */
+/* Laptop/Desktop View: Full-Slide Background Layouts (7-Slide Carousel) */
 @media (min-width: 769px) {
-  /* Slide 0 (Projector), Slide 3 (Education) & Slide 4 (LED Solutions): Display actual banner full width across 100% of viewport touching both edges */
+  /* Slide 0 (Projector), Slide 1 (Accessories), Slide 4 (Education), Slide 5 (LED Solutions) & Slide 6 (Video Conference) */
   .slide-item[data-slide="0"] .slide-bg-container,
-  .slide-item[data-slide="3"] .slide-bg-container,
-  .slide-item[data-slide="4"] .slide-bg-container {
+  .slide-item[data-slide="1"] .slide-bg-container,
+  .slide-item[data-slide="4"] .slide-bg-container,
+  .slide-item[data-slide="5"] .slide-bg-container,
+  .slide-item[data-slide="6"] .slide-bg-container {
     position: absolute !important;
     inset: 0 !important;
     width: 100% !important;
@@ -2029,8 +2031,10 @@ ul, ol {
   }
 
   .slide-item[data-slide="0"] .slide-img,
-  .slide-item[data-slide="3"] .slide-img,
-  .slide-item[data-slide="4"] .slide-img {
+  .slide-item[data-slide="1"] .slide-img,
+  .slide-item[data-slide="4"] .slide-img,
+  .slide-item[data-slide="5"] .slide-img,
+  .slide-item[data-slide="6"] .slide-img {
     position: absolute !important;
     inset: 0 !important;
     width: 100% !important;
@@ -2085,8 +2089,8 @@ ul, ol {
     border-color: #FFFFFF !important;
   }
 
-  /* Slide 1 (Home Theatre): Full-slide background layout with extreme left to right coverage */
-  .slide-item[data-slide="1"] .slide-bg-container {
+  /* Slide 2 (Home Theatre): Full-slide background layout with extreme left to right coverage */
+  .slide-item[data-slide="2"] .slide-bg-container {
     position: absolute !important;
     inset: 0 !important;
     width: 100% !important;
@@ -2097,7 +2101,7 @@ ul, ol {
     background-color: transparent !important;
   }
 
-  .slide-item[data-slide="1"] .slide-img {
+  .slide-item[data-slide="2"] .slide-img {
     position: absolute !important;
     inset: 0 !important;
     width: 100% !important;
@@ -2111,34 +2115,11 @@ ul, ol {
     box-shadow: none !important;
   }
 
-  .slide-item[data-slide="1"] .slide-overlay {
+  .slide-item[data-slide="2"] .slide-overlay {
     position: absolute !important;
     inset: 0 !important;
     z-index: 2 !important;
     background: linear-gradient(90deg, rgba(11, 14, 23, 0.65) 0%, rgba(11, 14, 23, 0.35) 42%, rgba(11, 14, 23, 0.05) 75%, rgba(11, 14, 23, 0) 100%) !important;
-  }
-
-  .slide-item[data-slide="1"] .btn-outline {
-    color: #FFFFFF !important;
-    border-color: rgba(255, 255, 255, 0.4) !important;
-  }
-
-  .slide-item[data-slide="1"] .btn-outline:hover {
-    background: rgba(255, 255, 255, 0.15) !important;
-    color: #FFFFFF !important;
-    border-color: #FFFFFF !important;
-  }
-
-  /* Slide 2 (Speaker): Full-slide background layout with crisp framing */
-  .slide-item[data-slide="2"] .slide-img {
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
-    object-position: center 60% !important;
-  }
-
-  .slide-item[data-slide="2"] .slide-overlay {
-    background: linear-gradient(90deg, rgba(11, 14, 23, 0.85) 0%, rgba(11, 14, 23, 0.55) 45%, rgba(11, 14, 23, 0.15) 100%) !important;
   }
 
   .slide-item[data-slide="2"] .btn-outline {
@@ -2152,9 +2133,32 @@ ul, ol {
     border-color: #FFFFFF !important;
   }
 
+  /* Slide 3 (Speaker): Full-slide background layout with crisp framing */
+  .slide-item[data-slide="3"] .slide-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 60% !important;
+  }
+
+  .slide-item[data-slide="3"] .slide-overlay {
+    background: linear-gradient(90deg, rgba(11, 14, 23, 0.85) 0%, rgba(11, 14, 23, 0.55) 45%, rgba(11, 14, 23, 0.15) 100%) !important;
+  }
+
+  .slide-item[data-slide="3"] .btn-outline {
+    color: #FFFFFF !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+  }
+
+  .slide-item[data-slide="3"] .btn-outline:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+  }
+
   /* Purple badge style directly above Projector & Speaker headings on laptop view (matching Reference Image 3) */
   .slide-item[data-slide="0"] .slide-badge,
-  .slide-item[data-slide="2"] .slide-badge {
+  .slide-item[data-slide="3"] .slide-badge {
     display: inline-block !important;
     color: #CE93D8 !important;
     background: rgba(142, 36, 170, 0.22) !important;
@@ -4011,13 +4015,14 @@ img, video, iframe {
     pointer-events: none;
   }
 
-  /* All 6 Mobile Transition Slides: Consistent Top Alignment & Layout */
+  /* All 7 Mobile Transition Slides: Consistent Top Alignment & Layout */
   .slide-item[data-slide="0"],
   .slide-item[data-slide="1"],
   .slide-item[data-slide="2"],
   .slide-item[data-slide="3"],
   .slide-item[data-slide="4"],
-  .slide-item[data-slide="5"] {
+  .slide-item[data-slide="5"],
+  .slide-item[data-slide="6"] {
     display: flex !important;
     flex-direction: column !important;
     justify-content: flex-start !important;
@@ -4031,7 +4036,8 @@ img, video, iframe {
   .slide-item[data-slide="2"] .slide-bg-container,
   .slide-item[data-slide="3"] .slide-bg-container,
   .slide-item[data-slide="4"] .slide-bg-container,
-  .slide-item[data-slide="5"] .slide-bg-container {
+  .slide-item[data-slide="5"] .slide-bg-container,
+  .slide-item[data-slide="6"] .slide-bg-container {
     position: relative !important;
     inset: auto !important;
     width: 100% !important;
@@ -4047,7 +4053,8 @@ img, video, iframe {
   .slide-item[data-slide="2"] .slide-img,
   .slide-item[data-slide="3"] .slide-img,
   .slide-item[data-slide="4"] .slide-img,
-  .slide-item[data-slide="5"] .slide-img {
+  .slide-item[data-slide="5"] .slide-img,
+  .slide-item[data-slide="6"] .slide-img {
     position: relative !important;
     top: auto !important;
     left: auto !important;
@@ -4062,7 +4069,8 @@ img, video, iframe {
   .slide-item[data-slide="2"] .slide-overlay,
   .slide-item[data-slide="3"] .slide-overlay,
   .slide-item[data-slide="4"] .slide-overlay,
-  .slide-item[data-slide="5"] .slide-overlay {
+  .slide-item[data-slide="5"] .slide-overlay,
+  .slide-item[data-slide="6"] .slide-overlay {
     position: absolute !important;
     inset: 0 !important;
     background: linear-gradient(180deg, rgba(11, 14, 23, 0) 65%, rgba(11, 14, 23, 0.75) 100%) !important;
@@ -4073,16 +4081,17 @@ img, video, iframe {
   .slide-item[data-slide="2"] .slide-content-wrapper,
   .slide-item[data-slide="3"] .slide-content-wrapper,
   .slide-item[data-slide="4"] .slide-content-wrapper,
-  .slide-item[data-slide="5"] .slide-content-wrapper {
+  .slide-item[data-slide="5"] .slide-content-wrapper,
+  .slide-item[data-slide="6"] .slide-content-wrapper {
     position: relative !important;
     z-index: 5 !important;
     width: 100% !important;
     padding: 0.75rem 1rem 1.75rem !important;
   }
 
-  /* Mobile Slide 0 & 2 Text & Price Styling (Matches Remaining Slides) */
+  /* Mobile Slide 0 & 3 Text & Price Styling (Matches Remaining Slides) */
   .slide-item[data-slide="0"] .slide-title,
-  .slide-item[data-slide="2"] .slide-title {
+  .slide-item[data-slide="3"] .slide-title {
     color: #FFFFFF !important;
     font-size: clamp(1.15rem, 4.2vw, 1.4rem) !important;
     font-weight: 800 !important;
@@ -4091,7 +4100,7 @@ img, video, iframe {
   }
 
   .slide-item[data-slide="0"] .slide-badge,
-  .slide-item[data-slide="2"] .slide-badge {
+  .slide-item[data-slide="3"] .slide-badge {
     display: inline-block !important;
     background: rgba(142, 36, 170, 0.22) !important;
     border: 1px solid rgba(206, 147, 216, 0.35) !important;
@@ -4107,7 +4116,7 @@ img, video, iframe {
   }
 
   .slide-item[data-slide="0"] .slide-price-badge,
-  .slide-item[data-slide="2"] .slide-price-badge {
+  .slide-item[data-slide="3"] .slide-price-badge {
     display: inline-flex !important;
     align-items: baseline !important;
     gap: 0.45rem !important;
@@ -4120,14 +4129,14 @@ img, video, iframe {
   }
 
   .slide-item[data-slide="0"] .slide-price-badge .price-tag,
-  .slide-item[data-slide="2"] .slide-price-badge .price-tag {
+  .slide-item[data-slide="3"] .slide-price-badge .price-tag {
     color: #38BDF8 !important;
     font-size: 1.25rem !important;
     font-weight: 800 !important;
   }
 
   .slide-item[data-slide="0"] .slide-price-badge .price-label,
-  .slide-item[data-slide="2"] .slide-price-badge .price-label {
+  .slide-item[data-slide="3"] .slide-price-badge .price-label {
     color: #94A3B8 !important;
     font-size: 0.7rem !important;
     font-weight: 700 !important;
@@ -4136,7 +4145,7 @@ img, video, iframe {
   }
 
   .slide-item[data-slide="0"] .slide-desc,
-  .slide-item[data-slide="2"] .slide-desc {
+  .slide-item[data-slide="3"] .slide-desc {
     color: #CBD5E1 !important;
     font-size: 0.8125rem !important;
     line-height: 1.45 !important;
@@ -4145,7 +4154,7 @@ img, video, iframe {
   }
 
   .slide-item[data-slide="0"] .slide-actions,
-  .slide-item[data-slide="2"] .slide-actions {
+  .slide-item[data-slide="3"] .slide-actions {
     display: flex !important;
     flex-direction: column !important;
     width: 100% !important;
@@ -4153,7 +4162,7 @@ img, video, iframe {
   }
 
   .slide-item[data-slide="0"] .slide-actions .btn,
-  .slide-item[data-slide="2"] .slide-actions .btn {
+  .slide-item[data-slide="3"] .slide-actions .btn {
     width: 100% !important;
     min-height: 42px !important;
     height: 42px !important;
@@ -4166,13 +4175,13 @@ img, video, iframe {
   }
 
   .slide-item[data-slide="0"] .btn-primary,
-  .slide-item[data-slide="2"] .btn-primary {
+  .slide-item[data-slide="3"] .btn-primary {
     background: #0066FF !important;
     color: #FFFFFF !important;
   }
 
   .slide-item[data-slide="0"] .btn-outline,
-  .slide-item[data-slide="2"] .btn-outline {
+  .slide-item[data-slide="3"] .btn-outline {
     color: #FFFFFF !important;
     border: 1.5px solid rgba(255, 255, 255, 0.4) !important;
     background: transparent !important;
